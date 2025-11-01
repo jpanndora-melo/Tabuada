@@ -1,10 +1,13 @@
-﻿Console.WriteLine("---Tabuada");
+﻿int n = 1;
+int numeroDigitado;
 
-int n = 1;
-int x = 3; // Número que terá a tabuada exibida
+Console.WriteLine("---Tabuada---");
+
+Console.Write("Digite um número: ");
+numeroDigitado = Convert.ToInt32(Console.ReadLine());
+
 while (n <= 10)
 {
-
-    Console.WriteLine($"{x} x {n} = {x*n}");
+    Console.WriteLine($"{numeroDigitado} x {n} = {numeroDigitado * n} ");
     n = n + 1;
-}   
+}
